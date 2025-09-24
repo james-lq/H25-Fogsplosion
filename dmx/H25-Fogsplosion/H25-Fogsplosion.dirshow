@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Show xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ShowVersion>1</ShowVersion>
+  <Preferences>
+    <HideGlobalSettingBehaviorPanel>false</HideGlobalSettingBehaviorPanel>
+    <HideGlobalSettingTimersPanel>false</HideGlobalSettingTimersPanel>
+    <HideGlobalSettingIOPanel>false</HideGlobalSettingIOPanel>
+    <HideGlobalSettingAudioPanel>false</HideGlobalSettingAudioPanel>
+    <HideGlobalSettingDmxPanel>false</HideGlobalSettingDmxPanel>
+    <HideGlobalSettingServosPanel>false</HideGlobalSettingServosPanel>
+    <HideSceneSettingNewBehaviorPanel>false</HideSceneSettingNewBehaviorPanel>
+    <HideSceneSettingSoundPanel>false</HideSceneSettingSoundPanel>
+    <HideSceneSettingDelaysAndLengthPanel>false</HideSceneSettingDelaysAndLengthPanel>
+    <HideSceneSettingOldBehaviorPanel>false</HideSceneSettingOldBehaviorPanel>
+  </Preferences>
+  <Joystick>
+    <Profiles />
+  </Joystick>
+  <AutoExternalConsoleLayout>true</AutoExternalConsoleLayout>
+  <ExportToControllerSDCardIsDefault>true</ExportToControllerSDCardIsDefault>
+  <AutoDmxChannelLayout>true</AutoDmxChannelLayout>
+  <DeviceList>
+    <Devices>
+      <Device xsi:type="DevicePicoDMX">
+        <CurrentDmxChannelLimit>33</CurrentDmxChannelLimit>
+        <CustomName />
+        <DMX_Address>0</DMX_Address>
+        <Outputs />
+        <IsVisible>true</IsVisible>
+        <DeviceModelString>FI-140</DeviceModelString>
+      </Device>
+    </Devices>
+  </DeviceList>
+  <SceneList>
+    <Scenes>
+      <Scene ID="Ambient-0">
+        <CustomName />
+      </Scene>
+      <Scene ID="Input1-0">
+        <CustomName />
+      </Scene>
+    </Scenes>
+    <CurrentSceneID>Input1-0</CurrentSceneID>
+  </SceneList>
+  <Variables />
+  <RfidTags />
+  <DisableControlInputSlaveCommunication>false</DisableControlInputSlaveCommunication>
+</Show>
