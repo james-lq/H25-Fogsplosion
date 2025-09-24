@@ -13,11 +13,29 @@
     <HideSceneSettingDelaysAndLengthPanel>false</HideSceneSettingDelaysAndLengthPanel>
     <HideSceneSettingOldBehaviorPanel>false</HideSceneSettingOldBehaviorPanel>
   </Preferences>
+  <CustomColours>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+    <int>16777215</int>
+  </CustomColours>
   <Joystick>
     <Profiles />
   </Joystick>
   <AutoExternalConsoleLayout>true</AutoExternalConsoleLayout>
-  <ExportToControllerSDCardIsDefault>true</ExportToControllerSDCardIsDefault>
+  <ExportToControllerSDCardIsDefault>false</ExportToControllerSDCardIsDefault>
   <AutoDmxChannelLayout>true</AutoDmxChannelLayout>
   <DeviceList>
     <Devices>
@@ -26,8 +44,96 @@
         <CustomName />
         <DMX_Address>0</DMX_Address>
         <Outputs />
+        <Inputs />
+        <ControlOutputsInputs />
+        <AnalogInputs />
         <IsVisible>true</IsVisible>
         <DeviceModelString>FI-140</DeviceModelString>
+      </Device>
+      <Device xsi:type="DeviceDmxCustom">
+        <CurrentDmxChannelLimit>0</CurrentDmxChannelLimit>
+        <CustomName>Geyser RGB</CustomName>
+        <DMX_Address>0</DMX_Address>
+        <Outputs>
+          <Output ID="1">
+            <GridRowHeight>120</GridRowHeight>
+            <MinValue>0</MinValue>
+            <DMX_Offset>0</DMX_Offset>
+            <ViewAsByte>3</ViewAsByte>
+            <IsVisible>true</IsVisible>
+            <DMX_Mask>255</DMX_Mask>
+            <CustomColor>Red</CustomColor>
+            <ExternalConsole>
+              <PageList />
+              <AddressList />
+              <OffsetList />
+            </ExternalConsole>
+            <CustomName>Fog</CustomName>
+            <DefaultValue xsi:type="xsd:unsignedByte">0</DefaultValue>
+            <RecordingEnabled>true</RecordingEnabled>
+            <Muted>false</Muted>
+          </Output>
+          <Output ID="2-4">
+            <GridRowHeight>20</GridRowHeight>
+            <MinValue>0</MinValue>
+            <DMX_Offset>1</DMX_Offset>
+            <ViewAsByte>1</ViewAsByte>
+            <IsVisible>true</IsVisible>
+            <DMX_Mask>255</DMX_Mask>
+            <CustomColor />
+            <ExternalConsole>
+              <PageList />
+              <AddressList />
+              <OffsetList />
+            </ExternalConsole>
+            <CustomName>Color</CustomName>
+            <DefaultValue xsi:type="xsd:int">0</DefaultValue>
+            <RecordingEnabled>true</RecordingEnabled>
+            <Muted>false</Muted>
+          </Output>
+          <Output ID="7">
+            <GridRowHeight>120</GridRowHeight>
+            <MinValue>0</MinValue>
+            <DMX_Offset>6</DMX_Offset>
+            <ViewAsByte>2</ViewAsByte>
+            <IsVisible>true</IsVisible>
+            <DMX_Mask>255</DMX_Mask>
+            <CustomColor>#FF8000</CustomColor>
+            <ExternalConsole>
+              <PageList />
+              <AddressList />
+              <OffsetList />
+            </ExternalConsole>
+            <CustomName>Strobe</CustomName>
+            <DefaultValue xsi:type="xsd:unsignedByte">0</DefaultValue>
+            <RecordingEnabled>true</RecordingEnabled>
+            <Muted>false</Muted>
+          </Output>
+          <Output ID="8">
+            <GridRowHeight>120</GridRowHeight>
+            <MinValue>0</MinValue>
+            <DMX_Offset>7</DMX_Offset>
+            <ViewAsByte>3</ViewAsByte>
+            <IsVisible>true</IsVisible>
+            <DMX_Mask>255</DMX_Mask>
+            <CustomColor />
+            <ExternalConsole>
+              <PageList />
+              <AddressList />
+              <OffsetList />
+            </ExternalConsole>
+            <CustomName>Dimmer</CustomName>
+            <DefaultValue xsi:type="xsd:unsignedByte">0</DefaultValue>
+            <RecordingEnabled>true</RecordingEnabled>
+            <Muted>false</Muted>
+          </Output>
+        </Outputs>
+        <IsVisible>true</IsVisible>
+        <Manufacturer>Chauvet</Manufacturer>
+        <FixtureNotes />
+        <ImageFileName>Chauvet_GeyserRGB_96.png</ImageFileName>
+        <IncludedWithDirector>true</IncludedWithDirector>
+        <DeviceModelString />
       </Device>
     </Devices>
   </DeviceList>
@@ -42,7 +148,10 @@
     </Scenes>
     <CurrentSceneID>Input1-0</CurrentSceneID>
   </SceneList>
-  <Variables />
+  <Variables>
+    <BoolVariables />
+    <IntVariables />
+  </Variables>
   <RfidTags />
   <DisableControlInputSlaveCommunication>false</DisableControlInputSlaveCommunication>
 </Show>
