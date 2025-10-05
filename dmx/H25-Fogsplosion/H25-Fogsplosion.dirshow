@@ -14,7 +14,7 @@
     <HideSceneSettingOldBehaviorPanel>false</HideSceneSettingOldBehaviorPanel>
   </Preferences>
   <CustomColours>
-    <int>8454143</int>
+    <int>65535</int>
     <int>16777215</int>
     <int>16777215</int>
     <int>16777215</int>
@@ -22,7 +22,7 @@
     <int>16777215</int>
     <int>16777215</int>
     <int>16777215</int>
-    <int>16777215</int>
+    <int>65535</int>
     <int>16777215</int>
     <int>16777215</int>
     <int>16777215</int>
